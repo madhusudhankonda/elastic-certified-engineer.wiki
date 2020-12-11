@@ -5,4 +5,4 @@ Objectives
 3. [Queries](3.-queries)
 4. [Aggregations](4.Aggregations)
 5. [Mapping and Text Analysis](4.Mapping-and-text-analysis)
-6. [Cluster Administration](4.Cluster Administration)
+6. [Cluster Administration](4.Cluster-administration)
